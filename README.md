@@ -1,6 +1,6 @@
 # Stock Price Direction Prediction with Tree Ensembles
 
-MSc FinTech coursework (Applied AI & Machine Learning, University of Westminster). Can Extra Trees and Random Forest classifiers predict whether Reliance Industries (RELIANCE.NS) will close higher tomorrow, and would trading on those signals beat buy-and-hold?
+MSc FinTech coursework (AI and Machine Learning in Financial Services, 7FNCE043W, University of Westminster, 2025). Can Extra Trees and Random Forest classifiers predict whether Reliance Industries (RELIANCE.NS) will close higher tomorrow, and would trading on those signals beat buy-and-hold?
 
 ## Approach
 
